@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.container {
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container h1 {
+    text-align: center;
+    margin-bottom: 35px;
+    
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+   
+    
+
+.user-card {
+    width: 300px;
+    margin: 0 auto 18px;
+    padding: 25px;
+    text-align: left;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px;
+}
+
+.user-card h2 {
+    margin: 0 0 20px;
+    color: brown;
+    font-size: 20px;
+}
+
+.user-card hr {
+    border-top: 1px solid ;
+}
+
+.user-card p {
+    margin: 0 0 12px;
+    font-size: 15px;
+    padding-bottom: 12px;
+   
+}
+
